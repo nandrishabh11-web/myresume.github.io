@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishabh Patil — WordPress Developer & Web Architect</title>
+  <meta name="description" content="Rishabh Patil is a Senior WordPress Developer specializing in E-Commerce, Landing Pages, Automation, and CRM integrations. Based in Delhi, India." />
+  <meta name="keywords" content="WordPress Developer, WooCommerce, Elementor, Web Developer, Delhi, India, Rishabh Patil" />
+  <meta property="og:title" content="Rishabh Patil — WordPress Developer" />
+  <meta property="og:description" content="Senior WordPress Developer specializing in E-Commerce, Landing Pages & Automations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">R_P</div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <div class="preloader-text" id="preloaderText">INITIALIZING SYSTEM...</div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="mono accent">RP</span>
+      <span class="nav-logo-text">RISHABH.PATIL</span>
+    </div>
+    <div class="nav-links">
+      <a href="#overview" class="nav-link" data-section="01">Overview</a>
+      <a href="#experience" class="nav-link" data-section="02">Experience</a>
+      <a href="#projects" class="nav-link" data-section="03">Projects</a>
+      <a href="#skills" class="nav-link" data-section="04">Skills</a>
+      <a href="#contact" class="nav-link" data-section="05">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="scrollToSection('contact')">HIRE ME ↗</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#overview" class="mobile-link" onclick="closeMobileMenu()">01 / OVERVIEW</a>
+    <a href="#experience" class="mobile-link" onclick="closeMobileMenu()">02 / EXPERIENCE</a>
+    <a href="#projects" class="mobile-link" onclick="closeMobileMenu()">03 / PROJECTS</a>
+    <a href="#skills" class="mobile-link" onclick="closeMobileMenu()">04 / SKILLS</a>
+    <a href="#contact" class="mobile-link" onclick="closeMobileMenu()">05 / CONTACT</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-label mono reveal-up">
+        <span class="accent">◈</span> WORDPRESS DEVELOPER &amp; WEB ARCHITECT
+      </div>
+      <h1 class="hero-title reveal-up">
+        <span class="hero-title-line">RISHABH</span>
+        <span class="hero-title-line hero-title-accent">PATIL</span>
+      </h1>
+      <p class="hero-sub reveal-up">
+        Building high-performance WordPress solutions,<br/>
+        E-Commerce stores &amp; automation workflows.
+      </p>
+      <div class="hero-actions reveal-up">
+        <button class="btn-primary" onclick="scrollToSection('projects')">
+          VIEW WORK ↗
+        </button>
+        <button class="btn-outline" onclick="scrollToSection('contact')">
+          GET IN TOUCH
+        </button>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num" data-count="500">0</span><span class="accent">+</span>
+          <span class="stat-label">Websites Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="45">0</span><span class="accent">%</span>
+          <span class="stat-label">Speed Boost</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span><span class="accent">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-orb">
+        <div class="orb-ring orb-ring-1"></div>
+        <div class="orb-ring orb-ring-2"></div>
+        <div class="orb-ring orb-ring-3"></div>
+        <div class="orb-core">
+          <div class="orb-inner-text">
+            <span class="mono accent">WP</span>
+            <span class="mono">DEV</span>
+          </div>
+        </div>
+        <div class="orb-node orb-node-1"><span>WordPress</span></div>
+        <div class="orb-node orb-node-2"><span>WooCommerce</span></div>
+        <div class="orb-node orb-node-3"><span>Elementor</span></div>
+        <div class="orb-node orb-node-4"><span>Automation</span></div>
+        <div class="orb-node orb-node-5"><span>SEO</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="mono">SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section id="overview">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-label mono reveal-left">
+          <span class="accent">01</span> / OVERVIEW
+        </div>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-left">
+          <h2 class="section-title reveal-up">
+            Crafting Digital<br/><span class="accent">Experiences</span><br/>That Convert.
+          </h2>
+          <p class="overview-text reveal-up">
+            I'm a Senior WordPress Developer &amp; Project Manager with 3+ years of hands-on experience building everything from sleek landing pages to complex e-commerce ecosystems and CRM-integrated platforms. Based in Delhi, India — delivering globally.
+          </p>
+          <div class="overview-badges reveal-up">
+            <span class="badge">🎓 MCA @ SGT University</span>
+            <span class="badge">📍 Delhi, India</span>
+            <span class="badge">💼 Available for Work</span>
+          </div>
+        </div>
+        <div class="overview-right">
+          <div class="expertise-list">
+            <div class="expertise-item reveal-right" data-delay="0">
+              <div class="expertise-num mono accent">01</div>
+              <div class="expertise-content">
+                <h3>WordPress &amp; WooCommerce</h3>
+                <p>Custom themes, plugin development, and performance-tuned e-commerce solutions.</p>
+              </div>
+            </div>
+            <div class="expertise-item reveal-right" data-delay="100">
+              <div class="expertise-num mono accent">02</div>
+              <div class="expertise-content">
+                <h3>Automation &amp; CRM</h3>
+                <p>Pabbly, Zapier, AiSensy, Zoho CRM, Hubspot — end-to-end workflow automation.</p>
+              </div>
+            </div>
+            <div class="expertise-item reveal-right" data-delay="200">
+              <div class="expertise-num mono accent">03</div>
+              <div class="expertise-content">
+                <h3>SEO &amp; Performance</h3>
+                <p>Core Web Vitals optimization, CDN deployment, caching &amp; security hardening.</p>
+              </div>
+            </div>
+            <div class="expertise-item reveal-right" data-delay="300">
+              <div class="expertise-num mono accent">04</div>
+              <div class="expertise-content">
+                <h3>Project Management</h3>
+                <p>Agile sprints, client communication, UAT testing &amp; team leadership.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-label mono reveal-left">
+          <span class="accent">02</span> / EXPERIENCE
+        </div>
+        <h2 class="section-title reveal-up">Work <span class="accent">History</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-up" data-delay="0">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <div class="card-role">WordPress Developer (Part-Time)</div>
+                <div class="card-company accent">CognoVerse</div>
+              </div>
+              <div class="card-meta">
+                <div class="card-date mono">Nov 2024 – Present</div>
+                <div class="card-type">Remote · Gurugram, HR</div>
+              </div>
+            </div>
+            <ul class="card-bullets">
+              <li>Developed SEO-friendly WordPress &amp; WooCommerce websites using Elementor and custom themes.</li>
+              <li>Managed plugin integration, maintenance, and performance optimization.</li>
+            </ul>
+            <div class="card-tags">
+              <span class="tag">Elementor</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">WooCommerce</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up" data-delay="100">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <div class="card-role">Senior Developer</div>
+                <div class="card-company accent">Top Talent Bridge LLP</div>
+              </div>
+              <div class="card-meta">
+                <div class="card-date mono">Nov 2024 – Nov 2025</div>
+                <div class="card-type">Full-time · Remote · Delhi</div>
+              </div>
+            </div>
+            <ul class="card-bullets">
+              <li>Developed automation workflows using Zoho, Pabbly, AiSensy &amp; Watti for operational efficiency.</li>
+              <li>Integrated REST APIs and enforced security protocols with WPScan, Wordfence &amp; Sucuri.</li>
+            </ul>
+            <div class="card-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Pabbly</span>
+              <span class="tag">AiSensy</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up" data-delay="200">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <div class="card-role">Senior WordPress Developer / Project Manager</div>
+                <div class="card-company accent">WapVenture Pvt Ltd</div>
+              </div>
+              <div class="card-meta">
+                <div class="card-date mono">Jan 2024 – Aug 2024</div>
+                <div class="card-type">On-site · Noida, UP</div>
+              </div>
+            </div>
+            <ul class="card-bullets">
+              <li>Developed high-performance WordPress solutions with Calendly and CRM integrations.</li>
+              <li>Boosted SEO visibility and site loading speed via caching &amp; optimization techniques.</li>
+              <li>Delivered updates based on analytics insights and user feedback.</li>
+            </ul>
+            <div class="card-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Calendly</span>
+              <span class="tag">CRM</span>
+              <span class="tag">SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up" data-delay="300">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <div class="card-role">WordPress Developer Intern</div>
+                <div class="card-company accent">Virtual Team Technologies</div>
+              </div>
+              <div class="card-meta">
+                <div class="card-date mono">Jun 2023 – Jul 2024</div>
+                <div class="card-type">Internship · Gurugram, HR</div>
+              </div>
+            </div>
+            <ul class="card-bullets">
+              <li>Designed responsive WordPress websites and implemented SEO best practices.</li>
+              <li>Assisted with plugin configuration, backups, staging deployments &amp; bug fixes.</li>
+              <li>Participated in sprint meetings, QA reviews &amp; UAT testing.</li>
+            </ul>
+            <div class="card-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Hostinger</span>
+              <span class="tag">QA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-label mono reveal-left">
+          <span class="accent">03</span> / PROJECTS
+        </div>
+        <h2 class="section-title reveal-up">Selected <span class="accent">Architectures</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up" data-delay="0">
+          <div class="project-num mono accent">01</div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category mono">CRM DEVELOPMENT / 2025</span>
+            </div>
+            <h3 class="project-title">Top Talent Bridge<br/>CRM Portal</h3>
+            <p class="project-desc">A custom no-code CRM &amp; project management system on Bubble.io automating workflows, task assignments, and reporting — cutting manual tasks by 60%.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="accent mono">60%</span>
+                <span>Manual Task Reduction</span>
+              </div>
+              <div class="highlight">
+                <span class="accent mono">∞</span>
+                <span>Scalable Data Structures</span>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">Bubble.io</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Dashboard</span>
+              <span class="tag">CRM</span>
+            </div>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+
+        <div class="project-card reveal-up" data-delay="100">
+          <div class="project-num mono accent">02</div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category mono">WORDPRESS / 2024–2025</span>
+            </div>
+            <h3 class="project-title">Bitweavers Client<br/>Portfolio Websites</h3>
+            <p class="project-desc">Delivered 500+ customized, mobile-responsive WordPress websites for clients in education, healthcare, real estate &amp; retail sectors.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="accent mono">500+</span>
+                <span>Websites Delivered</span>
+              </div>
+              <div class="highlight">
+                <span class="accent mono">4</span>
+                <span>Industry Sectors</span>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Elementor</span>
+              <span class="tag">Hostinger</span>
+              <span class="tag">CPT</span>
+              <span class="tag">ACF</span>
+            </div>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+
+        <div class="project-card reveal-up" data-delay="200">
+          <div class="project-num mono accent">03</div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category mono">E-COMMERCE / 2024</span>
+            </div>
+            <h3 class="project-title">WapVenture<br/>eCommerce Store</h3>
+            <p class="project-desc">A feature-rich WooCommerce store with dynamic product filters, secure payment systems, marketing tools &amp; analytics dashboards — boosting site speed by 45%.</p>
+            <div class="project-highlights">
+              <div class="highlight">
+                <span class="accent mono">45%</span>
+                <span>Speed Improvement</span>
+              </div>
+              <div class="highlight">
+                <span class="accent mono">CDN</span>
+                <span>Deployed</span>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span class="tag">WooCommerce</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">CDN</span>
+              <span class="tag">Analytics</span>
+            </div>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-label mono reveal-left">
+          <span class="accent">04</span> / SKILLS
+        </div>
+        <h2 class="section-title reveal-up">Technical <span class="accent">Arsenal</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up" data-delay="0">
+          <div class="skill-cat-label mono accent">// Languages</div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">HTML5</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+              <span class="skill-pct mono">92%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-pct mono">88%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-pct mono">75%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="100">
+          <div class="skill-cat-label mono accent">// Frameworks</div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">WordPress</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="97"></div></div>
+              <span class="skill-pct mono">97%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">WooCommerce</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-pct mono">90%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Elementor</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <span class="skill-pct mono">95%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Bootstrap</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct mono">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="200">
+          <div class="skill-cat-label mono accent">// Platforms &amp; Tools</div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">Pabbly / Zapier</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-pct mono">85%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">AiSensy / Watti</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              <span class="skill-pct mono">82%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Zoho / Hubspot CRM</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              <span class="skill-pct mono">78%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Bubble.io</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct mono">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="300">
+          <div class="skill-cat-label mono accent">// Soft Skills</div>
+          <div class="soft-skills">
+            <span class="soft-skill">Web Development &amp; Design</span>
+            <span class="soft-skill">Server Management</span>
+            <span class="soft-skill">Workflow &amp; Project Management</span>
+            <span class="soft-skill">Client Communication</span>
+            <span class="soft-skill">Team Leadership</span>
+            <span class="soft-skill">Agile / Sprint</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-label mono reveal-left">
+          <span class="accent">05</span> / EDUCATION
+        </div>
+        <h2 class="section-title reveal-up">Academic <span class="accent">Background</span></h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal-up" data-delay="0">
+          <div class="edu-icon mono accent">MCA</div>
+          <div class="edu-content">
+            <div class="edu-degree">Master's in Computer Application</div>
+            <div class="edu-school">SGT University, Gurugram</div>
+            <div class="edu-year mono">2025 – Present</div>
+          </div>
+          <div class="edu-badge">IN PROGRESS</div>
+        </div>
+        <div class="edu-card reveal-up" data-delay="150">
+          <div class="edu-icon mono accent">BCA</div>
+          <div class="edu-content">
+            <div class="edu-degree">Bachelor's in Computer Application</div>
+            <div class="edu-school">SGT University, Gurugram</div>
+            <div class="edu-year mono">2022 – 2025</div>
+          </div>
+          <div class="edu-badge completed">COMPLETED</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label mono reveal-left">
+        <span class="accent">06</span> / CONTACT
+      </div>
+      <div class="contact-big reveal-up">GET IN TOUCH</div>
+      <p class="contact-sub reveal-up">
+        Open to freelance projects, full-time opportunities, and exciting collaborations.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <span class="contact-label mono accent">EMAIL</span>
+            <a href="mailto:rishabh.wordpress.dev@gmail.com" class="contact-val">rishabh.wordpress.dev@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label mono accent">PHONE</span>
+            <a href="tel:+917217621424" class="contact-val">+91 72176 21424</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label mono accent">LOCATION</span>
+            <span class="contact-val">Delhi, India</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label mono accent">PORTFOLIO</span>
+            <a href="#" class="contact-val accent">dev-rishabh-patil</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label mono" for="cfName">NAME</label>
+                <input type="text" id="cfName" class="form-input" placeholder="Your Name" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label mono" for="cfEmail">EMAIL</label>
+                <input type="email" id="cfEmail" class="form-input" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="form-label mono" for="cfSubject">SUBJECT</label>
+              <input type="text" id="cfSubject" class="form-input" placeholder="Project / Opportunity" />
+            </div>
+            <div class="form-field">
+              <label class="form-label mono" for="cfMessage">MESSAGE</label>
+              <textarea id="cfMessage" class="form-input form-textarea" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+              SEND MESSAGE ↗
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-logo mono">R_P</div>
+        <div class="footer-copy">© 2025 Rishabh Patil. All rights reserved.</div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:rishabh.wordpress.dev@gmail.com" class="footer-link">Email ↗</a>
+        <a href="#" class="footer-link">LinkedIn ↗</a>
+        <a href="#" class="footer-link">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
